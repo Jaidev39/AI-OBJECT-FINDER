@@ -1,5 +1,7 @@
 # AI Object Finder
 
+> Early prototype built in 2020–2021 while learning JavaScript, p5.js, and ml5.js.
+
 A webcam-based object-finding prototype that detects objects in real time and alerts the user when a requested object is found.
 
 ## Overview
